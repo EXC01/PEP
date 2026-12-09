@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>РЕБ без міфів</title>
+<style>
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin:0; background:#0d1727; color:#eef4ff; font:17px/1.6 system-ui,sans-serif; }
+main, header, footer { max-width:1120px; margin:auto; padding:24px; }
+header { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; }
+a { color:#92d9ff; } nav { display:flex; gap:18px; flex-wrap:wrap; } nav a { text-decoration:none; }
+.hero { padding:65px 0; display:grid; grid-template-columns:1.4fr 1fr; align-items:center; gap:32px; }
+h1 { font-size:clamp(48px,8vw,90px); line-height:1; letter-spacing:-.055em; margin:18px 0; } h2 { font-size:32px; line-height:1.2; } h3 { margin-top:0; } p { color:#c3d0e2; }
+small,.tag { color:#92d9ff; } .tag { letter-spacing:.12em; font-size:13px; font-weight:700; }
+section { margin-bottom:48px; scroll-margin-top:20px; } .panel { background:#16263b; border:1px solid #30435d; border-radius:18px; padding:24px; }
+.grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; } .steps { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; } .steps strong { display:block; color:#92d9ff; font-size:25px; }
+button,.btn { font:inherit; cursor:pointer; border:1px solid #7acfff; border-radius:9px; padding:12px 17px; background:#92d9ff; color:#102033; font-weight:650; text-decoration:none; display:inline-block; } .secondary { background:transparent; color:#92d9ff; } .actions { display:flex; gap:12px; flex-wrap:wrap; } button:hover,.btn:hover { filter:brightness(1.12); } :focus-visible { outline:3px solid #ffda87; outline-offset:4px; }
+.warning { border-left:4px solid #ffce79; background:#302b29; padding:18px; margin-top:16px; border-radius:8px; color:#ffe4b5; }
+.chain { display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap; } .node { flex:1; min-width:100px; text-align:center; padding:16px 8px; background:#203b53; border-radius:10px; } .arrow { color:#92d9ff; } .screen { border:1px solid #68829c; border-radius:12px; padding:16px; background:#101c2d; } .screen b { display:block; } .muted { color:#c3d0e2; } .choices { display:grid; gap:10px; } .choices button { text-align:left; background:#20354c; color:#eef4ff; border-color:#526c86; } .choices button[aria-pressed=true] { border-color:#92d9ff; background:#31516c; } .result { margin-top:16px; padding:16px; border-radius:10px; background:#0d1727; } .result:empty { display:none; } .reset { margin-top:12px; background:transparent; color:#92d9ff; } footer { border-top:1px solid #30435d; } svg { width:100%; height:auto; } @media(max-width:700px) { .hero,.grid,.steps { grid-template-columns:1fr; } .hero { padding:28px 0; } main,header,footer { padding:18px; } .hero svg { max-width:280px; margin:auto; } .chain { flex-direction:column; } .node { width:100%; } .arrow { transform:rotate(90deg); } } @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+</style>
+</head>
+<body>
+<header><strong>◉ СИГНАЛ / ОСВІТА</strong><nav aria-label="Навігація"><a href="#about">Про РЕБ</a><a href="#guide">Пам'ятка</a><a href="#sim">Симуляції</a></nav></header>
+<main>
+<section class="hero"><div><span class="tag">ЦИВІЛЬНА БЕЗПЕКА</span><h1>РЕБ без<br>міфів.</h1><p>Дізнайся, чому може зникати сигнал, як перевіряти інформацію та діяти безпечно.</p><div class="actions"><a class="btn" href="#guide">Переглянути пам'ятку</a><a class="btn secondary" href="#sim">Запустити симуляцію</a></div><p><small>Навчальний матеріал. Усі симуляції умовні.</small></p></div>
+<svg viewBox="0 0 340 300" role="img" aria-label="Умовне зображення радіохвиль навколо телефона"><g fill="none" stroke="#5288a8" stroke-width="2"><circle cx="170" cy="150" r="125"/><circle cx="170" cy="150" r="95"/><circle cx="170" cy="150" r="65"/></g><rect x="132" y="82" width="76" height="136" rx="14" fill="#203b53" stroke="#92d9ff" stroke-width="3"/><path d="M150 142 Q170 122 190 142 M157 151 Q170 138 183 151 M165 160 Q170 155 175 160" fill="none" stroke="#92d9ff" stroke-width="4" stroke-linecap="round"/><circle cx="170" cy="194" r="4" fill="#92d9ff"/><circle cx="45" cy="150" r="6" fill="#92d9ff"/><circle cx="265" cy="150" r="5" fill="#ffce79"/></svg></section>
+<section id="about"><span class="tag">01 / ОСНОВИ</span><h2>Що відбувається зі зв'язком?</h2><div class="grid"><div class="panel"><h3>Радіохвилі та завади</h3><p>Телефон, Wi-Fi та інші бездротові системи передають інформацію за допомогою радіохвиль. Зв'язок може погіршитися через перешкоди, несправність пристрою, проблеми мережі або радіозавади.</p></div><div class="panel"><h3>Що таке РЕБ?</h3><p>Радіоелектронна боротьба (РЕБ) є широкою сферою дій, пов'язаних з електромагнітним середовищем, а не одним пристроєм. Втрата сигналу сама по собі не доводить навмисного втручання.</p></div></div></section>
+<section id="guide"><span class="tag">02 / ПАМ'ЯТКА</span><h2>Шість безпечних кроків</h2><div class="steps">
+<div class="panel"><strong>01</strong>Зберігай спокій. Один симптом не пояснює причину.</div><div class="panel"><strong>02</strong>Перевір заряд, налаштування, повідомлення та доступність мережі.</div><div class="panel"><strong>03</strong>Не поширюй неперевірені версії.</div><div class="panel"><strong>04</strong>Користуйся офіційними джерелами інформації.</div><div class="panel"><strong>05</strong>Дотримуйся вказівок фахівців. Не втручайся в радіоефір.</div><div class="panel"><strong>06</strong>При безпосередній загрозі дотримуйся правил безпеки та звертайся до відповідних служб.</div></div><div class="warning"><b>Важливо.</b> Не купуй і не вмикай пристрої для глушіння сигналу. Вони можуть порушити зв'язок інших людей та служб.</div></section>
+<section><span class="tag">03 / ВІЗУАЛЬНІ ПРИКЛАДИ</span><h2>Як розрізняти симптоми</h2><div class="panel"><h3>А. Шлях повідомлення</h3><div class="chain" role="img" aria-label="Відправник, канал зв'язку, приймач, повідомлення"><div class="node">Відправник</div><span class="arrow">→</span><div class="node">Канал зв'язку</div><span class="arrow">→</span><div class="node">Приймач</div><span class="arrow">→</span><div class="node">Повідомлення</div></div><p>Збій на різних етапах може виглядати однаково для користувача.</p></div><br><div class="panel"><h3>Б. Немає даних чи дані суперечливі?</h3><div class="grid"><div class="screen"><small>ЕКРАН 1</small><b>З'єднання втрачено</b><p>Останнє оновлення: 14:05</p>Нових даних немає.</div><div class="screen"><small>ЕКРАН 2</small><b>Джерело А: доступно</b><b>Джерело Б: недоступно</b><p>Потрібна перевірка.</p></div></div><p>Симптом допомагає поставити питання, але не встановлює причину.</p></div><br><div class="panel"><h3>В. Факт чи припущення?</h3><div class="grid"><div class="screen"><small>✓ СПОСТЕРЕЖЕННЯ</small><p>О 14:05 телефон показав повідомлення про втрату з'єднання.</p></div><div class="screen"><small> ? ПРИПУЩЕННЯ</small><p>Хтось навмисно втрутився у зв'язок.</p></div></div><p>Перше можна зафіксувати. Друге потребує незалежного підтвердження.</p></div></section>
+<section id="sim"><span class="tag">04 / ПРАКТИКА</span><h2>Перевір свої рішення</h2><div class="grid"><article class="panel simulation"><h3>1. Зник зв'язок</h3><p>Телефон перестав оновлювати дані. Що ти зробиш?</p><div class="choices"><button aria-pressed="false" data-answer="Корисний крок. Перевір заряд, налаштування та повідомлення системи. Причина збою поки невідома.">Перевірю пристрій</button><button aria-pressed="false" data-answer="Ризикований крок. Втрата зв'язку не доводить навмисного впливу. Перевір стан пристрою та офіційні повідомлення. Причина невідома.">Поширю версію про РЕБ</button><button aria-pressed="false" data-answer="Неперевірена порада може нашкодити. Користуйся інструкціями виробника та офіційними джерелами. Причина збою невідома.">Виконаю випадкову пораду з мережі</button><button aria-pressed="false" data-answer="Безпечний підхід. Перевір доступні офіційні повідомлення та дотримуйся інструкцій. До підтвердження причина невідома.">Дочекаюся офіційної інформації</button></div><div class="result" role="status" aria-live="polite"></div><button class="reset">Спробувати ще раз</button></article>
+<article class="panel simulation"><h3>2. Два джерела не сходяться</h3><div class="screen"><b>Карта: прохід доступний</b><b>Офіційне повідомлення: прохід закритий</b></div><p>Яким буде твій наступний крок?</p><div class="choices"><button aria-pressed="false" data-answer="Карта може бути застарілою. Не продовжуй рух усупереч офіційному попередженню. Перевір час і джерело; причина розбіжності невідома.">Довірюся карті</button><button aria-pressed="false" data-answer="Безпечний вибір. Зупинись у безпечному місці, дотримуйся офіційного обмеження та перевір час і джерело. Дочекайся уточнення. Причина розбіжності невідома.">Перевірю джерела та дочекаюся уточнення</button><button aria-pressed="false" data-answer="Не варто подавати суперечливі дані як підтверджені. Познач невизначеність, перевір офіційне джерело та не ігноруй обмеження.">Опублікую обидві версії як факти</button></div><div class="result" role="status" aria-live="polite"></div><button class="reset">Спробувати ще раз</button></article></div></section>
+</main><footer><h2>Джерела та авторство</h2><p>Рекомендовані джерела для перевірки інформації:</p><p><a href="https://dsns.gov.ua/">ДСНС України</a> · <a href="https://cip.gov.ua/">Держспецзв'язку України</a> · <a href="https://support.apple.com/uk-ua">Підтримка Apple</a> · <a href="https://www.itu.int/">Міжнародний союз електрозв'язку</a></p><p>Автор: Легкий Елізар<br>Дата: 09.12.2026<br>Усі сценарії вигадані та призначені лише для навчання.</p></footer>
+<script>
+const simulations = document.querySelectorAll('.simulation');
+for (const simulation of simulations) {
+    const buttons = simulation.querySelectorAll('[data-answer]');
+    const result = simulation.querySelector('.result');
+    for (const button of buttons) {
+        button.addEventListener('click', function () {
+            for (const item of buttons) item.setAttribute('aria-pressed', 'false');
+            button.setAttribute('aria-pressed', 'true');
+            result.textContent = button.dataset.answer;
+        });
+    }
+    simulation.querySelector('.reset').addEventListener('click', function () {
+        result.textContent = '';
+        for (const button of buttons) button.setAttribute('aria-pressed', 'false');
+        buttons[0].focus();
+    });
+}
+</script></body></html>
